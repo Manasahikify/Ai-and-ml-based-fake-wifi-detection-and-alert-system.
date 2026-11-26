@@ -1,0 +1,2 @@
+# Ai-and-ml-based-fake-wifi-detection-and-alert-system.
+Developed an AI and Machine Learning-Based Fake Wi-Fi Detection and Alert System to identify suspicious and rogue Wi-Fi networks and improve wireless network security. The system analyzes network parameters such as SSID, BSSID, signal strength, security type, channel frequency, and network behaviour to classify networks as safe or suspicious. 
